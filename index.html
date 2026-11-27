@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Y3T1 Revision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#f4f6f9; --surface:#fff; --fg:#18202d; --muted:#596476; --line:#d5dbe5;
+  --math:#2f8a63; --llp:#b5562a; --algo:#2950c8;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#10131a; --surface:#171b24; --fg:#e3e7ef; --muted:#9aa3b5; --line:#2b3242;
+  --math:#5cc08f; --llp:#f08a5b; --algo:#86a3ff; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:17px;line-height:1.55}
+main{max-width:920px;margin:0 auto;padding-block:max(48px,env(safe-area-inset-top)) 64px;padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+.eyebrow{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--f-display);font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.05;margin:.15em 0 .3em;text-wrap:balance}
+.lede{color:var(--muted);max-width:56ch;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+a.card{--c:var(--algo);display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:10px;padding:20px 20px 18px;transition:transform .15s,border-color .15s}
+a.card:hover{transform:translateY(-3px);border-color:var(--c)}
+a.card:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.code{font-family:var(--f-mono);font-size:.78rem;color:var(--c);font-weight:600;letter-spacing:.04em}
+.card h2{font-family:var(--f-display);font-size:1.45rem;line-height:1.15;margin:0}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;font-size:.85rem}
+.tag{font-family:var(--f-mono);font-size:.72rem;padding:2px 9px;border-radius:999px;border:1px solid var(--c);color:var(--c)}
+.go{font-weight:600;color:var(--c)}
+.math{--c:var(--math)} .llp{--c:var(--llp)} .algo{--c:var(--algo)}
+footer{margin-top:40px;font-size:.85rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Year 3 · Trimester 1</div>
+  <h1>Y3T1 Revision</h1>
+  <p class="lede">Study sites for this trimester's tests, one per module. Each opens in its own site.</p>
+
+  <div class="grid">
+    <a class="card algo" href="/Algo-Test2-Revision/">
+      <span class="code">CSD3130</span>
+      <h2>Algorithm Analysis</h2>
+      <p>Weeks 8–12: divide &amp; conquer, dynamic programming, graph algorithms. Step-through DP and graph labs, quiz, short-answer practice.</p>
+      <div class="meta"><span class="tag">Test 2 · Tue 1 Dec</span><span class="go">Open →</span></div>
+    </a>
+    <a class="card math" href="/Math-Midterm-Revision/">
+      <span class="code">PROB LAB</span>
+      <h2>Probability &amp; Statistics</h2>
+      <p>Midterm revision.</p>
+      <div class="meta"><span class="tag">Midterm</span><span class="go">Open →</span></div>
+    </a>
+    <a class="card llp" href="/LLP-Midterm-Revision/">
+      <span class="code">CSD3116</span>
+      <h2>Low-Level Programming</h2>
+      <p>Midterm revision.</p>
+      <div class="meta"><span class="tag">Midterm</span><span class="go">Open →</span></div>
+    </a>
+  </div>
+
+  <footer>Each module lives in its own repo and updates on its own.</footer>
+</main>
+</body>
+</html>
